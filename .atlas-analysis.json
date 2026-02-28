@@ -1,0 +1,172 @@
+{
+  "projectType": "data-platform",
+  "projectName": "MATRIX",
+  "projectDescription": "Drug repurposing platform using knowledge graphs, machine learning, and large-scale data processing to predict drug-disease treatment pairs.",
+  "theme": "sequoia",
+  "primaryColor": "#4051B5",
+  "lightColor": "#7B8BE8",
+  "darkColor": "#2A3685",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/overview",
+              "concepts/knowledge-graph",
+              "concepts/pipeline-architecture",
+              "concepts/data-flow"
+            ]
+          },
+          {
+            "group": "Pipeline",
+            "pages": [
+              "pipeline/ingestion",
+              "pipeline/integration",
+              "pipeline/preprocessing",
+              "pipeline/embeddings",
+              "pipeline/matrix-generation",
+              "pipeline/modeling",
+              "pipeline/inference",
+              "pipeline/evaluation"
+            ]
+          },
+          {
+            "group": "Shared Libraries",
+            "pages": [
+              "libraries/overview",
+              "libraries/matrix-auth",
+              "libraries/matrix-fabricator",
+              "libraries/matrix-gcp-datasets",
+              "libraries/matrix-mlflow-utils"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/environment-setup",
+              "development/testing",
+              "development/docker",
+              "development/debugging"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Infrastructure",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "infrastructure/overview",
+              "infrastructure/architecture"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "infrastructure/gcp-setup",
+              "infrastructure/terraform",
+              "infrastructure/kubernetes",
+              "infrastructure/ci-cd"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "infrastructure/monitoring",
+              "infrastructure/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Data & Services",
+        "groups": [
+          {
+            "group": "Data Sources",
+            "pages": [
+              "data/sources",
+              "data/core-entities",
+              "data/knowledge-graphs"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "services/kg-dashboard",
+              "services/moa-visualizer",
+              "services/synonymizer"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "API Reference",
+            "pages": [
+              "reference/cli-commands",
+              "reference/configuration",
+              "reference/datasets"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "reference/contributing",
+              "reference/changelog",
+              "reference/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-source knowledge graph integration (RTX-KG2, ROBOKOP)",
+    "Large-scale data processing with Apache Spark and PySpark",
+    "Graph embeddings generation for ML features",
+    "Drug-disease association matrix generation (~60 million pairs)",
+    "Machine learning pipeline using Kedro framework",
+    "Neo4j graph database for knowledge graph storage",
+    "MLflow experiment tracking and model management",
+    "Core entities pipeline for curated drug and disease lists",
+    "GCP infrastructure with Terraform/Terragrunt IaC",
+    "Docker-based local development environment",
+    "Multiple shared libraries for authentication, data fabrication, and utilities",
+    "Supporting services including KG dashboard and MOA visualizer"
+  ],
+  "publicApiSurface": [
+    "matrix run --env <environment> -p <pipeline>",
+    "matrix experiment <command>",
+    "kedro run --env <environment> -p <pipeline>",
+    "make install",
+    "make integration_test",
+    "make docker_build",
+    "make docker_push",
+    "make compose_up",
+    "make compose_down",
+    "terragrunt validate",
+    "terragrunt plan",
+    "terragrunt apply",
+    "matrix-auth library",
+    "matrix-fabricator library",
+    "matrix-gcp-datasets library",
+    "matrix-mlflow-utils library",
+    "matrix-pandera library",
+    "matrix-validator library",
+    "Core Entities Pipeline: drug_list, disease_list"
+  ]
+}
